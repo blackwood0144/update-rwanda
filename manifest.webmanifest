@@ -1,0 +1,12 @@
+
+{
+  "name": "UPDATE RWANDA",
+  "short_name": "UPDATE RWANDA",
+  "description": "Your trusted source for news and updates from Rwanda.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#171717"
+}
