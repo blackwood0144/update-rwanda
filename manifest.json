@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "UPDATE RWANDA",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "UPDATE RWANDA",
+  "start_url": "/",
+  "theme_color": "#171717",
+  "description": "Your trusted source for the latest news, breaking updates, events, business, sports and entertainment from Rwanda.",
+  "id": "./ "
+}
